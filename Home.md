@@ -5,7 +5,7 @@
  _help you with your research._
 
  What this workshop is not:  
- You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub - you will need to study other resources and ideally learn by doing (or not doing, there is no try :-) )
+ _You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub - you will need to study other resources and ideally learn by doing (or not doing, there is no try :-) )_
 
  Course equipment prerequisites
 *  Laptop (Ideally Windows or MacOS/OSX Linux can be supported but let us know before the session)
