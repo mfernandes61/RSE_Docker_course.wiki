@@ -14,6 +14,7 @@
 *  DockerHub account [link]
 *  Internet/Wifi access
 
-Advantageous to have:
+Advantageous to have (but not essential):  
 * Experience with using GitHub if not read this [link]
+* Experience using Linux to develop software
 
