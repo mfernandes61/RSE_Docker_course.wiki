@@ -1,8 +1,19 @@
 ### Welcome to the RSE_Docker_course wiki!
- What this workshop is abou:  
- The aim is to introduce you to the Docker Container software, to explore it's strengths & weakness wrt. other approaches,
- get some practical experience in how to create simple containers and explore ways in which adopting a docker approach can
- help you with your research.
+ What this workshop is about:  
+ _The aim is to introduce you to the Docker Container software, to explore it's strengths & weakness wrt. other approaches,_
+ _get some practical experience in how to create simple containers and explore ways in which adopting a docker approach can_
+ _help you with your research._
 
  What this workshop is not:  
- You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub
+ You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub - you will need to study other resources and ideally learn by doing (or not doing, there is no try :-) )
+
+ Course equipment prerequisites
+*  Laptop (Ideally Windows or MacOS/OSX Linux can be supported but let us know before the session)
+*  On a windows or Mac machine install Docker Toolbox [Link]
+*  GitHub account [link]
+*  DockerHub account [link]
+*  Internet/Wifi access
+
+Advantageous to have:
+* Experience with using GitHub if not read this [link]
+
