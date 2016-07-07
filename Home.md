@@ -10,7 +10,7 @@ The aim is to introduce you to the Docker Container software, to explore it's st
 ## Course equipment prerequisites
 *  Laptop (Ideally Windows or MacOS/OSX Linux can be supported but let us know before the session)
 *  On a windows or Mac machine install Docker Toolbox [Link here](https://www.docker.com/products/docker-toolbox)
-*  On a linux machine install Docker command line [Link here](https://docs.docker.com/engine/installation/linux/)
+*  On a Linux machine install Docker Engine command line [Link here](https://docs.docker.com/engine/installation/linux/)
 *  GitHub account [Link here](https://github.com/)
 *  DockerHub account [Link here](https://hub.docker.com/)
 *  Internet/Wifi access
