@@ -1,7 +1,7 @@
 ### Welcome to the RSE_Docker_course wiki!
 ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Docker_whale.png)  
 
-__**What this workshop is about:**__  
+**What this workshop is about:**  
 The aim is to introduce you to the Docker Container software, to explore it's strengths & weakness wrt. other approaches, get some practical experience in how to create simple containers and explore ways in which adopting a docker approach can help you with your research.
 
  **What this workshop is not:**  
