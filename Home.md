@@ -9,14 +9,14 @@ The aim is to introduce you to the Docker Container software, to explore it's st
 
  Course equipment prerequisites
 *  Laptop (Ideally Windows or MacOS/OSX Linux can be supported but let us know before the session)
-*  On a windows or Mac machine install Docker Toolbox [Link]
-*  GitHub account [link]
-*  DockerHub account [link]
+*  On a windows or Mac machine install Docker Toolbox [Link here](https://www.docker.com/products/docker-toolbox)
+*  GitHub account [Link here](https://github.com/)
+*  DockerHub account [Link here](https://hub.docker.com/)
 *  Internet/Wifi access
 
 Advantageous to have (but not essential):  
-* Experience with using GitHub if not read this [link]
-* Experience using Linux to develop software
+* Experience with using GitHub if not read [this.](https://guides.github.com/activities/hello-world/)
+* Some experience using Linux to develop & install software
 
 Mark Fernandes ([IFR](http://www.ifr.ac.uk))  
  ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/IFRLogo.png)
