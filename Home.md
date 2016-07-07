@@ -1,4 +1,5 @@
 ### Welcome to the RSE_Docker_course wiki!
+![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Docker_whale.png)
  What this workshop is about:  
  _The aim is to introduce you to the Docker Container software, to explore it's strengths & weakness wrt. other approaches,_
  _get some practical experience in how to create simple containers and explore ways in which adopting a docker approach can_
@@ -18,3 +19,4 @@ Advantageous to have (but not essential):
 * Experience with using GitHub if not read this [link]
 * Experience using Linux to develop software
 
+Mark Fernandes ([IFR](http://www.ifr.ac.uk)) ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/IFRLogo.png)
