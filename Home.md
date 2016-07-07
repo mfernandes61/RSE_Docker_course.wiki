@@ -7,7 +7,7 @@ The aim is to introduce you to the Docker Container software, to explore it's st
  **What this workshop is not:**  
  You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub - you will need to study other resources and ideally learn by doing (or not doing, there is no try :-) )
 
-###  Course equipment prerequisites
+## Course equipment prerequisites
 *  Laptop (Ideally Windows or MacOS/OSX Linux can be supported but let us know before the session)
 *  On a windows or Mac machine install Docker Toolbox [Link here](https://www.docker.com/products/docker-toolbox)
 *  GitHub account [Link here](https://github.com/)
