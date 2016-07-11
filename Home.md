@@ -15,7 +15,7 @@ The aim is to introduce you to the Docker Container software, to explore it's st
 *  GitHub account [Link here](https://github.com/)
 *  DockerHub account [Link here](https://hub.docker.com/)
 *  Internet/Wifi access
-* Headphones to listen to video screncasts without disturbing others
+* Headphones to listen to video screencasts without disturbing others
 
 **Advantageous to have (but not essential):**  
 * Experience with using GitHub if not read [this.](https://guides.github.com/activities/hello-world/)
