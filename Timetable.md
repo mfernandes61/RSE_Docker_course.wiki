@@ -1,4 +1,4 @@
-**Time         Task         Aim             Learning Objectives**  
+**Time         Task                  Aim                   Learning Objectives**  
 Talk: Introduction - What is Docker?  
 Task: Connect Github to Dockerhub  
 Task: pull down Simple Dockerfile from course Github and push to your github & trigger autobuild  
