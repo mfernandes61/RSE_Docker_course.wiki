@@ -7,4 +7,5 @@ Additionally a container can be configured to expose just those network ports th
 * Container life cycle - focused upon a process. When it ends so does container. Great for running apps like web-servers.
 For interactive Linux sessions we need to get sneaky and use scripts that are stay-alive processes. We can give the 'terminal' access via a web-browser using ShellinaBox.
 
-Security
+* Security - tread carefully & only allow trusted users to control the Docker daemon....
+* For a more in-depth, Wikipedia has quite a good article [here.](https://en.wikipedia.org/wiki/Docker_(software))
