@@ -1,5 +1,16 @@
 * What is Docker Hub?
-Public Registry of Docker images (Note can have private registries on Docker Hub or by running your own - this is implemented as a Docker container!)
-* Searching the Docker hub from web-browser & command-line
+A Public Registry of Docker images (Note we can have private registries on Docker Hub or by running your own - this is implemented as a Docker container!). Think phone App Store for Docker containers.
+Let us now go and visit it at [https://hub.docker.com/](https://hub.docker.com/) and create a (free) user account.
+* Searching the Docker hub  
+**Web-browser**  
+**Command-line**  
+All docker commands are prefaced with docker (NB if user is not in 'docker' group in /etc/group then it must also be prefaced with 'sudo') - to get a list of the docker commands and options just type 'docker' and hit return.  
+docker <command> --help gives more detailed help for that <command>
+Open a terminal session on our VM.  
+
+  * Our first command that we will use is 'docker login'. You need to supply your username, password and the e-mail address that you registered with. To logout, the command is (surprise, surprise) 'docker logout'.  
+  * The next command we will use is the search command, try 'docker search etherpad'  
+
+---
 * Automated builds (Coupling to GitHub)
 * Creating Organisations
