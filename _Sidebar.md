@@ -3,7 +3,7 @@
 ---
 2. [About Docker ](https://github.com/mfernandes61/RSE_Docker_course/wiki/About-Docker)  
 ---
-3. [Docker-Hub: Downloading & Running a docker container from the command-line & from Windows/Mac GUI]  
+3. [Docker-Hub: Downloading & Running a docker container from the command-line & from Windows/Mac GUI] 
 (https://github.com/mfernandes61/RSE_Docker_course/wiki/Docker-Hub)   
 ---
 4. Getting started with the Dockerfile - create a simple container & run it  
