@@ -1,11 +1,12 @@
 * Docker uses a union filesystem created from image layers and can provide a complete software ecosystem (container) for your software to run in. 
-![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Docker%20lego%20bricks.png) 
-An advantage is that if a second container is downloaded that has common layers with an existing one then these do not need to be downloaded or take up more space.
-* It can be deployed to a users machine be it Mac or Windows (using Kitematic)  or Linux without interfering with their configuration in those OSs.
+![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Docker%20lego%20bricks.png) Image produced in [Lego Digital Designer](http://ldd.lego.com/en-gb/).  
+An advantage is that if a second container is downloaded that has common layers with an existing one then these do not need to be downloaded or take up more space.  
+An additional advantage occurs if a layer is updated e.g. installing a newer version of a support library, then only that layer needs to be downloaded to update the container (a la 'diff' command).
+This updating will also happen when a user uses Docker to run the 'latest' version of a container (more later)
+* It can be deployed to a users machine be it Mac or Windows (using Kitematic)  or Linux without interfering with their configuration in those Operating Systems.
 * Docker containers are 'isolated' software instances that contain only the software to carry out a particular application.
 Additionally a container can be configured to expose just those network ports that it requires and can re-map 'standard' ports to other port numbers. For persistent storage it can also mount disks/directories on a host.
 * Container life cycle - focused upon a process. When it ends so does container. Great for running apps like web-servers.
-For interactive Linux sessions we need to get sneaky and use scripts that are stay-alive processes. We can give the 'terminal' access via a web-browser using ShellinaBox.
-
-* Security - tread carefully & only allow trusted users to control the Docker daemon....
-* For a more in-depth, Wikipedia has quite a good article [here.](https://en.wikipedia.org/wiki/Docker_(software))
+For interactive Linux sessions we need to get sneaky and use scripts that are stay-alive processes. We can give the 'terminal' access via a web-browser using ShellinaBox.  
+* Security - tread carefully & only allow trusted users (placed in the docker linux user group) to control the Docker daemon especially as the daemon can have access to mounted volumes on the host. Docker is still quite a young technology (1st release was 13/3/2013) and is being actively developed to make it more secure. That said, using it as a means of deploying trusted applications to a user is different in many ways to providing outward-facing web-services. More details can be found [here](https://docs.docker.com/engine/security/security/).  
+* For further coverage of Docker with further resources, Wikipedia has quite a good article [here.](https://en.wikipedia.org/wiki/Docker_(software))
