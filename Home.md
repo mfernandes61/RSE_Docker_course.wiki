@@ -6,7 +6,8 @@
 The aim is to introduce you to the Docker Container software, to explore it's strengths & weaknesses wrt. other approaches, get some practical experience in how to create simple containers and explore ways in which adopting a docker approach can help you with your research.
 
  **What this workshop is not:**  
- You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub - you will need to study other resources and ideally learn by doing (or not doing, there is no try :-) )
+ You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub - you will need to study other resources and ideally learn by doing (or not doing, there is no try :-) )  
+![](https://github.com/mfernandes61/RSE_Docker_course/blob/6a277b62507105ba976a200108f8228545840c21/images/Yoda.jpg?raw=true)
 
 **Workshop A2**  
 Using Docker for Research Software development & deployment
