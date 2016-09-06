@@ -36,4 +36,3 @@ We will build some simple containers and incorporate code infrastructure of a va
 * Some experience using Linux to develop & install software
 
 Mark Fernandes ([IFR](http://www.ifr.ac.uk))  
- ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/IFRLogo.png)
