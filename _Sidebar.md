@@ -1,5 +1,5 @@
 **Introduction to Docker and Software deployment**  
-1. Course Introduction: (Exercise using the Etherpad) - What are the barriers to users finding and using your software?  
+1. Course Introduction: (Exercise using the Etherpad) - [What are the barriers to users finding and using your software? Don't click HERE until asked to - no peeking! :-)](https://github.com/mfernandes61/RSE_Docker_course/wiki/Possible-Software-Installation-barriers)  
 ---
 2. [About Docker ](https://github.com/mfernandes61/RSE_Docker_course/wiki/About-Docker)  
 ---
@@ -7,7 +7,7 @@
 ---
 4. Getting started with the Dockerfile - create a simple container & run it  
 ---
-5. [Installing software (Etherpad exercise - What are the different ways we install software under linux?) Do not click HERE until asked to - No peeking! :-)](https://github.com/mfernandes61/RSE_Docker_course/wiki/Installing-Software-Exercise-1-(suggested-answers---no-peeking))  
+5. [Installing software (Etherpad exercise - What are the different ways we install software under linux?) Do not click HERE until asked to - no peeking! :-)](https://github.com/mfernandes61/RSE_Docker_course/wiki/Installing-Software-Exercise-1-(suggested-answers---no-peeking))  
 ---
 6.  
 ---
