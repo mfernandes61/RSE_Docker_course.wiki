@@ -19,3 +19,37 @@ RUN	Executes a command and save the result as a new layer
 USER	Sets the default user within the container
 VOLUME	Creates a shared volume that can be shared among containers or by the host machine
 WORKDIR	Set the default working directory for the container
+----------------------------
+NB Unless user is in the ‘docker’ group in /etc/group then docker commands have to be preceded by ‘sudo ‘.
+Key commands start with ‘docker’. Help is available from CL with –help option e.g.
+docker –help
+docker build --help
+docker login --username=<dockerhub_username> --email=<your_email@your_org.com>
+Logs you into the Docker Hub (You can log out using ‘surprise’ docker logout).
+docker search <phrase e.g. a repository name like ‘mfernandes61’ or a desired package e.g. ‘Qiime’)
+docker pull <tag> e.g. mfernandes61/ifr_epad
+downloads any layers needed (i.e. not previously downloaded) to construct requested image
+[Quick demo of Kitematic under Windows doing search & pull]
+docker images – lists images on your system (‘ls’ for container images)
+[Learn about Dockerfile at this stage]
+docker build –constructs the layers for a new image based upon a Dockerfile
+docker tag <image ID> <dockerhub_username e.g. fred> <tag e.g.coolimage:latest>
+Tags your image with a human-readable name
+docker push fred/coolimage:latest
+Pushes the image into a repository under your account.
+docker run
+Runs the named image with the set parameters e.g.
+‘docker run -d -p 9001:9001 -p 80:80 -v /home/data:/data ifr_epad’
+-d
+-p
+-v
+[Housekeeping on your Docker server]
+docker ps
+docker stop
+docker rm
+docker rmi
+docker stats <container ID>  (i.e. ‘top’ for docker containers)
+
+cid - $(docker run....)
+docker kill $cid
+docker rm $cid
