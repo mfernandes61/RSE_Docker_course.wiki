@@ -1,0 +1,1 @@
+![Institute of Food Research 2016 ](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/IFRLogo.png)
