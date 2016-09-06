@@ -7,7 +7,7 @@ The aim is to introduce you to the Docker Container software, to explore it's st
 
  **What this workshop is not:**  
  You will not go away with a comprehensive knowledge of Docker, GitHub, Docker Hub - you will need to study other resources and ideally learn by doing (or not doing, there is no try :-) )  
-![](https://github.com/mfernandes61/RSE_Docker_course/blob/6a277b62507105ba976a200108f8228545840c21/images/Yoda.jpg?raw=true)
+![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/yoda_do_or_donot.jpg)
 
 **Workshop A2**  
 Using Docker for Research Software development & deployment
