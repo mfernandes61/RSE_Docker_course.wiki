@@ -9,6 +9,7 @@ docker <command> --help gives more detailed help for that <command>
 Open a terminal session on our VM.  
 
   * Our first command that we will use is 'docker login'. You need to supply your username, password and the e-mail address that you registered with. To logout, the command is (surprise, surprise) 'docker logout'.  
+![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Doc_cli_login.png)
   * The next command we will use is the search command, try 'docker search etherpad'  
 
 ---
