@@ -17,15 +17,10 @@ Key commands start with ‘docker’. Help is available from CL with –help opt
 docker –help
 docker build --help  
 
-docker login --username=<dockerhub_username> --email=<your_email@your_org.com>
-Logs you into the Docker Hub (You can log out using ‘surprise’ docker logout).  
-docker search <phrase e.g. a repository name like ‘mfernandes61’ or a desired package e.g. ‘Qiime’)  
-docker pull <tag> e.g. mfernandes61/ifr_epad  
-downloads any layers needed (i.e. not previously downloaded) to construct requested image
-[Quick demo of Kitematic under Windows doing search & pull]
-docker images – lists images on your system (‘ls’ for container images)
-[Learn about Dockerfile at this stage]
-docker build –constructs the layers for a new image based upon a Dockerfile
+If we use 'docker pull <tag> e.g. mfernandes61/ifr_epad'  then it downloads any layers needed (i.e. not previously downloaded) to construct requested image.  
+[Quick demo of Kitematic under Windows doing search & pull if time]  
+docker images – lists images on your system (‘ls’ for container images)  
+docker build –constructs the layers for a new image based upon a Dockerfile  
 docker tag <image ID> <dockerhub_username e.g. fred> <tag e.g.coolimage:latest>
 Tags your image with a human-readable name
 docker push fred/coolimage:latest
@@ -38,11 +33,11 @@ Runs the named image with the set parameters e.g.
 -v maps VOLUMEs to a host directory
 
 ## Housekeeping on your Docker server
-docker ps
-docker stop [ID] stops the execution of the container with the stated id.
-docker rm [ID] removes the container matchin id (can be a list of ids)
-docker rmi
-docker stats <container ID>  (i.e. ‘top’ for docker containers)
+'docker ps' shows containers running on your host
+'docker stop [ID]' stops the execution of the container with the stated id.
+'docker rm [ID]'  removes the container matching id (can be a list of ids)
+'docker rmi [ID]' removes pulled image id (only do this is space is a concern)
+'docker stats <container ID>'  (i.e. ‘top’ for docker containers)
 
 cid - $(docker run....)
 docker kill $cid
