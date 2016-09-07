@@ -27,10 +27,10 @@ We will build some simple containers and incorporate code infrastructure of a va
 *  Laptop (Ideally Windows or MacOS/OSX Linux can be supported but let us know before the session)
 *  On a windows or Mac machine install Docker Toolbox [Link here](https://www.docker.com/products/docker-toolbox)
 *  On a Linux machine install Docker Engine command line [Link here](https://docs.docker.com/engine/installation/linux/)
-*  GitHub account [Link here](https://github.com/)
+*  GitHub account [Link here](https://github.com/) (If you have time to try linking the 2 hubs for automated builds & don't have an account)  
 *  DockerHub account [Link here](https://hub.docker.com/)
 *  Internet/Wifi access
-* Headphones to listen to video screencasts without disturbing others
+* Headphones to listen to video screencasts without disturbing others (Due to time limitations I have omitted these but intend to update the github with links. Headphones are necessary if you don't want to disturb colleagues or get odd looks in the library!)   
 
 **Advantageous to have (but not essential):**  
 * Experience with using GitHub if not read [this.](https://guides.github.com/activities/hello-world/)
