@@ -1,3 +1,4 @@
+## * They don't know about your software or where to find it (and Google returned 2000+ hits & most of those were irrelevant)  
 ## * Running a different distribution of Linux => problems with supported versions of libraries, different package managers, kernel versions...
 ## * Running the same distribution as you but not the same version (older or newer) => still potential for problems as above
 ## * May be unwilling to install your Research software especially if they have to upgrade/downgrade their Linux as they use other software that they don't want to break.
