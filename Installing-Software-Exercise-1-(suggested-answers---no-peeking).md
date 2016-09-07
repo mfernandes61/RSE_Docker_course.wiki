@@ -6,4 +6,6 @@ A sample list:
 * pip install (Python enthusiasts) or easy_install
 * pkg install (BSD/FreeBSD)
 * brew install
-* npm install
+* npm install  
+
+If you haven't met some of these feel free to exercise your google-fu!
