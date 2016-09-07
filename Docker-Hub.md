@@ -18,6 +18,3 @@ Open a terminal session on our VM.
 **KItematic (GUI for Macs & Windows)**  
 ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Kitematic_search.png)  
 ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Kitematic%20launch.png)
----
-* Automated builds (Coupling to GitHub)
-* Creating Organisations
