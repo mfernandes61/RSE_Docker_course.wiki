@@ -1,4 +1,5 @@
-Here is an Example Dockerfile
+Here is an Example Dockerfile  
+
     FROM ubuntu
     MAINTAINER Mark Fernandes <mark.fernandes@ifr.ac.uk>
 
