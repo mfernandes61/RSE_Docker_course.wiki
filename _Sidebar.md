@@ -7,7 +7,7 @@
 ---
 4. [Getting started with the Dockerfile - create a simple container & run it](https://github.com/mfernandes61/RSE_Docker_course/wiki/Dockerfile)  
 ---
-5. [Installing software (Etherpad exercise - What are the different ways we install software under linux?) Do not click HERE until asked to - no peeking! :-)](https://github.com/mfernandes61/RSE_Docker_course/wiki/Installing-Software-Exercise-1-(suggested-answers---no-peeking))  
+5. [Installing software (Etherpad exercise - What are the different ways we install software under linux?) Do not click HERE until asked to - no peeking! :-)](https://github.com/mfernandes61/RSE_Docker_course/wiki/Installing-Software-Exercise--(suggested-answers---no-peeking))  
 ---
 6.  [Building an interactive user Command-line environment](https://github.com/mfernandes61/RSE_Docker_course/wiki/Build-a-interactive-environment)
 ---
