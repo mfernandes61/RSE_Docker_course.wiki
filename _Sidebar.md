@@ -11,9 +11,7 @@
 ---
 6.  [Building an interactive user Command-line environment](https://github.com/mfernandes61/RSE_Docker_course/wiki/Build-a-interactive-environment)
 ---
-7.  
+7.  Git Hub & automated builds & User support  
 ---
-8. Git Hub & automated builds & User support  
----
-9. [Wrap-up](https://github.com/mfernandes61/RSE_Docker_course/wiki/Wrap-up)  
+8. [Wrap-up](https://github.com/mfernandes61/RSE_Docker_course/wiki/Wrap-up)  
 ---
