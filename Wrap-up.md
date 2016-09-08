@@ -10,6 +10,10 @@ cid - $(docker run....)
 docker kill $cid  
 docker rm $cid  
 
+## Want to stop and remove all currently running containers?  
+docker stop $(docker ps -aq)  
+docker rm $(docker ps -aq)  
+
 ## Dockerfile tricks  
 * Use && to combine command - this reduces the number of layers and can result in smaller images (downside file is not so readable  
 * Use \ to continue long lines (just like Linux) which can improve readability when you have large lists of pre requisite packages  
