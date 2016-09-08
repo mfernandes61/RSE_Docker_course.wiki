@@ -71,17 +71,6 @@ If we use 'docker pull <tag> e.g. mfernandes61/ifr_epad'  then it downloads any 
 -p enables you to remap an EXPOSEd container port to a different port on your host  
 -v maps VOLUMEs to a host directory  
 
-## Housekeeping on your Docker server
-'docker ps' shows containers running on your host
-'docker stop [ID]' stops the execution of the container with the stated id.
-'docker rm [ID]'  removes the container matching id (can be a list of ids)
-'docker rmi [ID]' removes pulled image id (only do this is space is a concern)
-'docker stats <container ID>'  (i.e. ‘top’ for docker containers)
-
-cid - $(docker run....)
-docker kill $cid
-docker rm $cid
-
 "--------------------------------"  
 **Summary of Dockerfile Commands:**  
 ADD	Copies a file from the host system onto the container  
