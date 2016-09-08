@@ -14,6 +14,8 @@ Open a terminal session on our VM.
 ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Doc_cli_login.png)
   * The next command we will use is the search command, try 'docker search etherpad'  
 ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Doc_cli_search.png)  
+  * To run a existing simple docker container from our terminal type:  
+'docker run docker/whalesay cowsay boo' You have now run a Docker container!   
 
 **KItematic (GUI for Macs & Windows)**  
 ![](https://github.com/mfernandes61/RSE_Docker_course/blob/master/images/Kitematic_search.png)  
