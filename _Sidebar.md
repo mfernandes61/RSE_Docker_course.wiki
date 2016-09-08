@@ -15,5 +15,5 @@
 ---
 8. Git Hub & automated builds & User support  
 ---
-9. Wrap-up  
+9. [Wrap-up](https://github.com/mfernandes61/RSE_Docker_course/wiki/Wrap-up)  
 ---
