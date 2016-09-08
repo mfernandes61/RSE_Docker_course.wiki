@@ -1,5 +1,30 @@
 Here is an Example Dockerfile
-{insert here}
+    FROM ubuntu
+    MAINTAINER Mark Fernandes <mark.fernandes@ifr.ac.uk>
+
+    # simple Dockerfile to practice docler build & demo automatic builds
+    ENV APP_USER=guest \
+      APP_HOME=/home/$APP_USER
+
+    USER root
+
+    RUN mkdir $APP_HOME/test && cd $APP_HOME/test
+    WORKDIR $APP_HOME/test 
+
+    ADD Welcome.txt /etc/motd
+    RUN mkdir /output /scripts
+    ADD simple.sh scripts/simple.sh
+    ADD *.txt $APP_HOME
+
+    RUN chmod +x scripts/simple.sh 
+
+    EXPOSE 22
+
+    VOLUME $APP_HOME/output
+
+    ENTRYPOINT ["scripts/simple.sh"]
+    CMD ["/bin/bash"]  
+
 It usually starts with a base image. Some are supplied by organisations like Ubuntu that represent minimal systems for different versions of their Linux distribution. How ever you can start with an existing Docker container as a base image and inherit the whole environment as your starting point.  
 MAINTAINER  
 RUN  
