@@ -11,26 +11,28 @@ Important Tip: If you do use an existing container ALWAYS look at its Dockerfile
 
 ----------------------------
 ## Let us now build a container from a Dockerfile (and some ancillaries)
-**First let us learn about the 'docker' command**  
+**First let us learn a bit about the 'docker' command**  
 NB Unless user is in the ‘docker’ group in /etc/group then docker commands have to be preceded by ‘sudo ‘.
 Key commands start with ‘docker’. Help is available from CL with –help option e.g.
 docker –help
 docker build --help  
 
+    I have created a Github repository that has a (very) simple Dockerfile (shown above) with additional files. 
+    Please download it from the Github (either git clone if you are familiar with git or just download the 
+    zip-file and unzip it) into a work directory on your RSE2016 VM or on a Linux machine with Docker engine installed.  
+ Please download from [here](https://github.com/mfernandes61/RSE_simple_docker)  
+
 If we use 'docker pull <tag> e.g. mfernandes61/ifr_epad'  then it downloads any layers needed (i.e. not previously downloaded) to construct requested image.  
 [Quick demo of Kitematic under Windows doing search & pull if time]  
-docker images – lists images on your system (‘ls’ for container images)  
-docker build –constructs the layers for a new image based upon a Dockerfile  
-docker tag <image ID> <dockerhub_username e.g. fred> <tag e.g.coolimage:latest>
-Tags your image with a human-readable name
-docker push fred/coolimage:latest
-Pushes the image into a repository under your account.  
-docker run  
-Runs the named image with the set parameters e.g.
-‘docker run -d -p 9001:9001 -p 80:80 -v /home/data:/data ifr_epad’
--d means run this in background i.e. daemon
--p enables you to remap an EXPOSEd container port to a different port on your host
--v maps VOLUMEs to a host directory
+'docker images' lists images on your system (‘ls’ for container images)  
+'docker build <conext>'  constructs the layers for a new image based upon a Dockerfile e.g. 'docker build .' will build based on a Dockerfile in the current directory
+'docker tag <image ID> <dockerhub_username e.g. fred/image:tag>'  e.g. docker tag <ID> fred/coolimage:latest> Tags your image with a human-readable name
+'docker push fred/coolimage:latest' Pushes the image into a repository under your account.  
+'docker run' Runs the named image with the set parameters e.g.  
+‘docker run -d -p 9001:9001 -p 80:80 -v /home/data:/data ifr_epad’  
+-d means run this in background i.e. daemon  
+-p enables you to remap an EXPOSEd container port to a different port on your host  
+-v maps VOLUMEs to a host directory  
 
 ## Housekeeping on your Docker server
 'docker ps' shows containers running on your host
