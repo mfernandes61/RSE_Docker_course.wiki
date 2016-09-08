@@ -47,11 +47,23 @@ docker build --help
     zip-file and unzip it) into a work directory on your RSE2016 VM or on a Linux machine with Docker engine installed.  
  Please download from [here](https://github.com/mfernandes61/RSE_simple_docker)  
 
-If we use 'docker pull <tag> e.g. mfernandes61/ifr_epad'  then it downloads any layers needed (i.e. not previously downloaded) to construct requested image.  
-[Quick demo of Kitematic under Windows doing search & pull if time]  
-'docker images' lists images on your system (‘ls’ for container images)  
+    Enter 'docker build .' in the directory which contains the Dockerfile and the build process will begin. At the 
+    end, if all goes well a docker Id will be printed e.g. 6ab29bfebe64. I (a mere mortal) have trouble remembering 
+    hex numbers fortunately we can use another docker command called tag to give it a more human appellation.
+    Enter 'docker tag ID <hubaccountid>/containername:tag' e.g. in my case:
+    'docker tag 6ab29bfebe64 mfernandes61/simple_docker:latest'
+    If you issue a 'docker images' command you should see our new container plus it's base image (ubuntu) listed
+    
+
+What these commands do:
 'docker build <conext>'  constructs the layers for a new image based upon a Dockerfile e.g. 'docker build .' will build based on a Dockerfile in the current directory
 'docker tag <image ID> <dockerhub_username e.g. fred/image:tag>'  e.g. docker tag <ID> fred/coolimage:latest> Tags your image with a human-readable name
+'docker images' lists images on your system (‘ls’ for container images)  
+
+More docker commands
+If we use 'docker pull <tag> e.g. mfernandes61/ifr_epad'  then it downloads any layers needed (i.e. not previously downloaded) to construct requested image.  
+[Quick demo of Kitematic under Windows doing search & pull if time]  
+
 'docker push fred/coolimage:latest' Pushes the image into a repository under your account.  
 'docker run' Runs the named image with the set parameters e.g.  
 ‘docker run -d -p 9001:9001 -p 80:80 -v /home/data:/data ifr_epad’  
