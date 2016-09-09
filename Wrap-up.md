@@ -19,4 +19,9 @@ docker rm $(docker ps -aq)
 * Use \ to continue long lines (just like Linux) which can improve readability when you have large lists of pre requisite packages  
 * If you look at my Dockerfiles you will notice I prefix all apt-get installs with an apt-get to ensure ALL the packages get updated (this can be a downside of the layers) and I try and clear up temp & cache files to reduce the size of a layer which translates into a smaller container.
 * Spend some time examining other people's Dockerfiles on the Docker Hub and you will learn lots of tricks (even broken ones have value here).
-   
+
+***
+
+## Feedback form  
+Please leave constructive feedback [here.](https://goo.gl/forms/so451bwrlb5u1fTB3)   
+Thank you.
