@@ -65,7 +65,9 @@ More docker commands
 If we use 'docker pull <tag> e.g. mfernandes61/ifr_epad'  then it downloads any layers needed (i.e. not previously downloaded) to construct requested image.  
 [Quick demo of Kitematic under Windows doing search & pull if time]  
 
-'docker push fred/coolimage:latest' Pushes the image into a repository under your account.  
+#### 'docker push fred/coolimage:latest' Pushes the image into a repository under your account. (NB you must 'docker login first)  
+e.g. I would 'docker push mfernandes61/myimage:latest'  
+
 'docker run' Runs the named image with the set parameters e.g.  
 ‘docker run -d -p 9001:9001 -p 80:80 -v /home/data:/data ifr_epad’  
 -d means run this in background i.e. daemon  
