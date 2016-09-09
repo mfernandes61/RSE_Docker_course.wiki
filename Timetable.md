@@ -1,54 +1,45 @@
 **Timetable**  
 
 ---
-Task: What are the factors that hamper people finding, installing and using your software (Use Etherpad to record)
-Aim: List barriers to adoption of Research software
-Outcome: Identify the barriers to usage of Research Software
-Duration:
-
-Talk: Introduction - What is Docker?  Demo of Docker Hub (App shop) Finding software (Kitematic, Docker CLI & web)
-      Dockerfile - Recipe for containers
-Aim: 
-Outcome:
-Duration:
-
-Task: What ways do we install software under Linux?  (use the Etherpad)
-Aim: Recall the methods for installing software environments
-Outcome: A list which we shall appraise software installations in Dockerfiles
-Duration:
-
-Task: Find a repository package and examine it's DockerFile
-Aim: 
-Outcome:
-Duration:
-
-Talk:  Dockerfile tricks part 1  
-Aim:   
-Outcome:  
+Task: 1) What are the factors that hamper people finding, installing and using your software (Use Etherpad to record)  
+Aim: List barriers to adoption of Research software  
+Outcome: Identify the barriers to usage of Research Software  
 Duration:  
 
-Task: Pull 1st Course Dockerfile, debug & build  
-Aim:   
-Outcome:  
+Talk: 2) Introduction - What is Docker?  
+Aim:  Give some background to Docker technology  
+Outcome:  Learner will gain understanding of how docker achieves it's containerization and some advantages  
 Duration:  
 
-Task: 
-Aim: 
-Outcome:
-Duration:
+Task: 3) Docker Hub (App shop) Finding software (Kitematic, Docker CLI & web)  
+Aim:  Show how potential users can find software using the hub and the type of information developers should supply  
+Outcome:  Learners gain appreciation of value of Hub in promoting their software  
+Duration:  
 
-Task: 
-Aim: 
-Outcome:
-Duration:
-Bonus activity 1: Connect Github to Dockerhub  
-Task: pull down Simple Dockerfile from course Github and push to your github & trigger autobuild  
-Bonus activity 2: Use Kitematic to run built container  
- 
-Talk: Doing interactive sessions in Docker using Shellinabox  
-Task: Pull basic shellinabox Dockerfile into your Github, add your software packages, Build & launch in KM  
-Talk: Persistent storage with VOLUME  
-Task: Modify your Dockerfile to use VOLUMES  
+Task: 4) Build a simple container from a Dockerfile (Recipe for containers)  
+Aim:  Introduce the Dockerfile syntax and some more docker commands related to building containers  
+Outcome:   Gain confidence in creating containers from Dockerfiles and understand how they describe the environment  
+Duration:   
 
-Talk: Summary & discussion
+Task: 5) What ways do we install software under Linux?  (use the Etherpad)  
+Aim: Recall the methods for installing software environments  
+Outcome: A list which we shall appraise software installations in Dockerfiles  
+Duration:  
+
+Talk/demo/task: 6) Building an interactive user command-line environment  
+Aim: Show 'eternal' process and how to give user a linux terminal using shellinabox  
+Outcome:   Learner grounded in one way of achieving the above  
+Duration:  
+
+Demo/Task:  7) Github and automated builds  
+Aim:   Explain how automated Docker builds can be achieved  
+Outcome:  Learner should have an understanding of how this works and where the log file for build are.  
+Duration:   
+
+Talk/Task:  8) Wrap-up   
+Aim:   Touch base on any ideas not understood, show useful tricks  
+Outcome:  Learner should now feel confident in being able to apply new knowledge  
+Duration:  
+
+
 
