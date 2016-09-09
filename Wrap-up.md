@@ -6,7 +6,7 @@
 'docker stats <container ID>'  (i.e. ‘top’ for docker containers)  
 
 ## Have trouble remembering those IDs or want to script them?  
-cid - $(docker run....)  
+cid = $(docker run....)  
 docker kill $cid  
 docker rm $cid  
 
